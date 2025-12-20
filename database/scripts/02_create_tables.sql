@@ -4,6 +4,25 @@
 -- Student: ISHEMA MANZI Bernard (ID: 28962, Group D)
 -- =====================================================
 
+-- =====================================================
+-- Database Connection (examples)
+-- Provided connection string: ISHEMABERNARDMANZ_SCHEMA_HOJG2/NPHVxR3NES5BU4BZY93YXFD29YC!3R@//db.freesql.com:1521/23ai_34ui2
+-- Use one of the examples below to connect to the Oracle instance.
+-- SQL*Plus:
+--   CONNECT ISHEMABERNARDMANZ_SCHEMA_HOJG2/NPHVxR3NES5BU4BZY93YXFD29YC!3R@//db.freesql.com:1521/23ai_34ui2
+-- SQLcl:
+--   sql ISHEMABERNARDMANZ_SCHEMA_HOJG2/NPHVxR3NES5BU4BZY93YXFD29YC!3R@//db.freesql.com:1521/23ai_34ui2
+-- or
+--   sql -L ISHEMABERNARDMANZ_SCHEMA_HOJG2/NPHVxR3NES5BU4BZY93YXFD29YC!3R@//db.freesql.com:1521/23ai_34ui2
+-- Oracle SQL Developer (New Connection):
+--   Username: ISHEMABERNARDMANZ_SCHEMA_HOJG2
+--   Password: NPHVxR3NES5BU4BZY93YXFD29YC!3R
+--   Hostname: db.freesql.com
+--   Port: 1521
+--   Service name: 23ai_34ui2
+-- NOTE: Keep credentials secure. Do not commit passwords to public repos.
+
+
 -- Connect as bernard user
 -- CONNECT bernard/bernard@d_28962_bernard_stockOptimization_db
 

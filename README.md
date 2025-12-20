@@ -81,7 +81,7 @@ CONNECT bernard/bernard@d_28962_bernard_stockOptimization_db
 ## Project Structure
 
 ```
-manzi_pl_sql/
+bernard_pl_sql/
 ├── README.md                          # This file
 ├── database/
 │   ├── scripts/
@@ -233,7 +233,7 @@ This project implements:
 For questions or issues, please contact:
 - **Student:** ISHEMA MANZI Bernard
 - **Student ID:** 28962
-- **Email:** [Your Email]
+- **Email:** ishemabernardmanzi@gmail.com
 
 ---
 
